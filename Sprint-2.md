@@ -1,1 +1,1 @@
-This is
+Welcome to the SE Phase 1/Sprint 2 wiki!
