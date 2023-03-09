@@ -1,7 +1,7 @@
 Welcome to the SE Project wiki!
 
 
-Collaborators:
+*Collaborators:*
 - [Amir Ezzati](https://github.com/amirezzati)
 - [Poorya Abbasi](https://github.com/poorya-abbasi)
 - [Setayesh Yousefnia](https://github.com/codates)
