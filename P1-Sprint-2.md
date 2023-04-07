@@ -8,11 +8,17 @@ Welcome to the SE Phase 1/Sprint 2 wiki!
 ## issue #15: [Reset / Change password](https://github.com/amirezzati/SE/issues/15) (Critical)
 <div dir="rtl">
 بخش reset password متشکل از دو صفحه است و آغاز فرآیند آن از صفحه ورود خواهد بود. دو صفحه​های تشکیل دهنده این بخش شامل صفحه​ی دریافت ایمیل از کاربر برای ارسال لینک فراموشی و صفحه تعیین رمز عبور جدید پس از کلیک بر روی لینک دریافت شده در ایمیل است که کاربر در این صفحه می​تواند رمز عبور جدیدی برای خود تعیین کرده و سپس به جریان ورود به حساب کاربری بازگردد.     
+
+
+<br></br>      
 <p align="center">
 <img src="https://user-images.githubusercontent.com/62298323/230563324-101ba102-ba96-422a-aa50-ae031aabe55f.png" height="400">
 <img src="https://user-images.githubusercontent.com/62298323/230561869-87a69d83-009f-46ba-bd5b-064176977f92.jpg" height="400">
 </p>
 صفحه تغییر گذرواژه مشابه صفحه تعیین گذرواژه جدید می باشد، با این تفاوت که یک فیلد اضافه مربوط به دریافت گذرواژه فعلی نیز دارد و اعتبار سنجی مربوط به فرآیند تغییر گذرواژه از این طریق اتفاق می افتد.     
+
+
+<br></br>      
 <p align="center">
 <img src="https://user-images.githubusercontent.com/62298323/230563584-eb622205-cce8-4beb-9179-8887ae71bb37.png" height="400">
 </p>
@@ -24,6 +30,7 @@ Welcome to the SE Phase 1/Sprint 2 wiki!
 این صفحه همه فعالیت​های خود کاربر مانند پست​ها، اخبار، رویدادها و… را نشان می​دهد. همچنین پست​های دیگری که لایک یا بازنشر کرده و یا برای آن کامنت گذاشته است، در دیوار قابل مشاهده است.
 همچنین چندین tab وجود دارد که می​توان نوع مطالب را فیلتر کرد و مثلا فقط اخبار یا نظرسنجی ها را مشاهده کرد.        
 
+<br></br>      
 <p align="center">
 <img src="https://user-images.githubusercontent.com/62298323/230563994-40c7a2e2-811e-4621-9109-7dcaad59df23.png" height="400">
 </p>
@@ -34,6 +41,7 @@ Welcome to the SE Phase 1/Sprint 2 wiki!
 <div dir="rtl">
 کاربر می​تواند پست جدیدی ایجاد کند. این پست می​تواند بصورت private یا public باشد. اگر حالت private را انتخاب کنید می​توان مشخص کرد که فقط خود کاربر بتواند ببیند یا اینکه followerهای او هم بتوانند مشاهده کنند.     
 
+<br></br>      
 <p align="center">
 <img src="https://user-images.githubusercontent.com/62298323/230564194-97cfa469-26eb-4f35-b4ae-adffb0f84e5b.png" height="400">
 </p>
