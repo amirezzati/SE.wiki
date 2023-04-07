@@ -5,7 +5,7 @@ Welcome to the SE Phase 1/Sprint 2 wiki!
 در اینجا توضیحات هر issue و آن‌که در هر issue چه کارهایی انجام داده‌ایم و هر صفحه چه کاربردهایی دارد، نوشته شده است.
 </div>
 
-# issue #15: [Reset / Change password](https://github.com/amirezzati/SE/issues/15) (Critical)
+## issue #15: [Reset / Change password](https://github.com/amirezzati/SE/issues/15) (Critical)
 <div dir="rtl">
 بخش reset password متشکل از دو صفحه است و آغاز فرآیند آن از صفحه ورود خواهد بود. دو صفحه​های تشکیل دهنده این بخش شامل صفحه​ی دریافت ایمیل از کاربر برای ارسال لینک فراموشی و صفحه تعیین رمز عبور جدید پس از کلیک بر روی لینک دریافت شده در ایمیل است که کاربر در این صفحه می​تواند رمز عبور جدیدی برای خود تعیین کرده و سپس به جریان ورود به حساب کاربری بازگردد.     
 
@@ -14,7 +14,7 @@ Welcome to the SE Phase 1/Sprint 2 wiki!
 برچسب این issue، به​دلیل اهمیتی که دارد critical است. چون اگر کاربر نتواند رمزش را بازیابی کند، امکان احراز هویت و ورود کاربر وجود نخواهد داشت. همچنین اگر کاربر نتواند گذرواژه خود را تغییر دهد، ممکن است از لحاظ امنیتی حسابش دچار آسیب شود.
 </div>
 
-# issue #6: [Wall](https://github.com/amirezzati/SE/issues/6) (Major)
+## issue #6: [Wall](https://github.com/amirezzati/SE/issues/6) (Major)
 <div dir="rtl">
 این صفحه همه فعالیت​های خود کاربر مانند پست​ها، اخبار، رویدادها و… را نشان می​دهد. همچنین پست​های دیگری که لایک یا بازنشر کرده و یا برای آن کامنت گذاشته است، در دیوار قابل مشاهده است.
 همچنین چندین tab وجود دارد که می​توان نوع مطالب را فیلتر کرد و مثلا فقط اخبار یا نظرسنجی ها را مشاهده کرد.        
@@ -22,7 +22,7 @@ Welcome to the SE Phase 1/Sprint 2 wiki!
 برچسب این issue چون بخش مهمی از برنامه را تشکیل داده و صفحه​ای شامل همه فعالیت​های کاربر است، major خواهد بود.  
 </div>
 
-# issue #14: [Create post](https://github.com/amirezzati/SE/issues/14) (Major)
+## issue #14: [Create post](https://github.com/amirezzati/SE/issues/14) (Major)
 <div dir="rtl">
 کاربر می​تواند پست جدیدی ایجاد کند. این پست می​تواند بصورت private یا public باشد. اگر حالت private را انتخاب کنید می​توان مشخص کرد که فقط خود کاربر بتواند ببیند یا اینکه followerهای او هم بتوانند مشاهده کنند.     
 
@@ -31,7 +31,7 @@ Welcome to the SE Phase 1/Sprint 2 wiki!
 برچسب این issue چون بخش مهمی از برنامه را تشکیل داده و ایجاد پست توسط کاربر با آن صورت می‌گیرد، major خواهد بود.  
 </div>
 
-# issue #7: [Events](https://github.com/amirezzati/SE/issues/7) (Normal)
+## issue #7: [Events](https://github.com/amirezzati/SE/issues/7) (Normal)
 <div dir="rtl">
 تصویر سمت چپ، صفحه اصلی بخش رویدادهاست. در قسمت جنرال تمامی رویدادهای در جریان بصورت کارت به همراه اطلاعات (عنوان رویداد، خلاصه توضیح، تاریخ و زمان) نمایش داده می‌شود. اگر کاربر از قبل در رویدادی شرکت کرده باشد در بالا سمت چپ آن رویداد لیبل کوچک به رنگ بنفشی ظاهر می​شود. (Attended)
 در قسمت request، رویدادهایی که از کاربر درخواست حضور داشتند نمایش داده خواهند شد که اعلان آن در صفحه اعلانات نیز نمایش داده می​شود. با فشردن گزینه​ی مداد در امتداد سمت راست لیبل events، کاربر می تواند رویداد خود را بسازد. 
@@ -41,7 +41,7 @@ Welcome to the SE Phase 1/Sprint 2 wiki!
 برچسب این issue یعنی رویدادها، چون بخش پر اهمیتی از برنامه نیست، normal خواهد بود.  	
 </div>
 
-# issue #8: [News](https://github.com/amirezzati/SE/issues/8) (Normal)
+## issue #8: [News](https://github.com/amirezzati/SE/issues/8) (Normal)
 <div dir="rtl">
 در این صفحه می‌توان به اخبار از دسته‌های مختلف دست پیدا کرد. کاربر قابلیت جستجو از طریق نوار جستجو و همچنین تعیین نوع دسته اخبار را دارد. با فشردن گزینه + در سمت راست عبارت Discover نیز کاربر می تواند مستقیما خبر جدیدی منتشر کند. در هر کادر خبر، عنوان، دسته‌بندی، کاربری ناشر و تاریخ و تصویر آن نشان داده شده است.      
 
@@ -49,7 +49,7 @@ Welcome to the SE Phase 1/Sprint 2 wiki!
 </div>
 
 
-# issue #12: [Poll](https://github.com/amirezzati/SE/issues/12) (Normal)
+## issue #12: [Poll](https://github.com/amirezzati/SE/issues/12) (Normal)
 <div dir="rtl">
 یکی دیگر از امکاناتی که کاربران در هنگام ایجاد یک پست از آن برخوردار هستند، قابلیت ایجاد یک نظرسنجی است. می​توان نظرسنجی چند گزینه​ای تشکیل داد. همچنین می​توان در نظرسنجی​های گذاشته شده توسط دیگر کاربران شرکت کرد و رای داد.       
 
@@ -57,7 +57,7 @@ Welcome to the SE Phase 1/Sprint 2 wiki!
 </div>
 
 
-# issue #13: [Video stream](https://github.com/amirezzati/SE/issues/13) (Normal)
+## issue #13: [Video stream](https://github.com/amirezzati/SE/issues/13) (Normal)
 <div dir="rtl">
 کاربران می​توانند ویدیوهای مختلفی را در قالب پست با یکدیگر به اشتراک بگذارند. قابلیت استریم کردن نیز برای این کار وجود دارد.        
 
