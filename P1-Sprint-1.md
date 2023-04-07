@@ -1,4 +1,7 @@
 Welcome to the SE Phase 1/Sprint 1 wiki!
+<div dir="rtl">
+در اینجا توضیحات هر issue و آن‌که در هر issue چه کارهایی انجام داده‌ایم و هر صفحه چه کاربردهایی دارد، نوشته شده است.
+</div>
 
 # issue #1: [Login / signup](https://github.com/amirezzati/SE/issues/1) (Critical)
 <div dir="rtl">
