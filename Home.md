@@ -21,11 +21,13 @@ Welcome to the SE Project wiki!
 <img src="https://user-images.githubusercontent.com/62298323/230574439-0d39acb9-be03-4d79-9ef5-b4d10f68c3b2.png" height="200">
 <img src="https://user-images.githubusercontent.com/62298323/230574457-c7f99f60-4c51-494b-bb06-2bdc4955709c.png" height="200">
 
+
+</p>
+<p align="center">
 <img src="https://user-images.githubusercontent.com/62298323/230574978-afb168b5-6265-43bc-ba9a-5c98189dd759.png" height="200">
 <img src="https://user-images.githubusercontent.com/62298323/230574986-f00f0d4f-9afa-40dc-ada3-bf83acbafdc8.png" height="200">
 <img src="https://user-images.githubusercontent.com/62298323/230574993-d0868ad0-9538-4a52-aa92-7a7959dbd021.png" height="200">
-</p>
-<p align="center">
+
 <img src="https://user-images.githubusercontent.com/62298323/230565641-3da2a9cc-85ac-466c-bed5-1a65639542a6.png" height="200">
 
 <img src="https://user-images.githubusercontent.com/62298323/230564194-97cfa469-26eb-4f35-b4ae-adffb0f84e5b.png" height="200">
@@ -33,7 +35,8 @@ Welcome to the SE Project wiki!
 <img src="https://user-images.githubusercontent.com/62298323/230566032-10af5bc8-064d-4dde-aff7-77d5599045e9.png" height="200">
 <img src="https://user-images.githubusercontent.com/62298323/230566246-4e1cb0e6-a0d5-4867-9887-c9e5d14b43a3.png" height="200">
 <img src="https://user-images.githubusercontent.com/62298323/230566312-b45afce1-5cc2-487c-ac3b-1266bd253af2.png" height="200">
-
+</p>
+<p align="center">
 <img src="https://user-images.githubusercontent.com/62298323/230564460-a0c3336b-adea-4c22-a9f2-2f7af912fcd8.png" height="200">
 <img src="https://user-images.githubusercontent.com/62298323/230564529-dfd830ab-1751-4a25-bd90-d9c9df52bf2b.png" height="200">
 <img src="https://user-images.githubusercontent.com/62298323/230574699-1e2e4792-dd4a-4193-be09-a0f8885e2ba9.png" height="200">
